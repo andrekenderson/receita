@@ -1,0 +1,133 @@
+HTML
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Página de receitas</title>
+</head>
+<body>
+    <div classe="receita">
+    <h1>Salgadinho de Queijo (3 Ingredientes)</h1>
+        <picture>
+            <source srcset="assets/img/salgadinho-de-queijo.avif" type="image.avif">
+            <source srcset="assets/img/salgadinho-de-queijo.png">
+            <img src="assets/img/salgadinho-de-queijo.avif" alt="Prato cheio de bolinhos">
+        </picture>
+    <p>Este salgadinho é delicioso e fácil de se fazer.</p>
+   
+    <p>Ingredientes:</p>   
+        <ul>
+            <li>2 xícaras de farinha de trigo.</li>
+            <li>100g de queijo parmesão ralado.</li>
+            <li>150g de manteiga ou margarina (em temperatura ambiente).</li>
+        </ul>
+
+    <p>Modo de preparo:</p>
+        <ol>
+            <li>Em uma tigela, misture a farinha de trigo e o queijo parmesão.</li>
+            <li>Adicione a manteiga aos poucos, misturando com as mãos até obter uma massa lisa e homogênea que solte completamente das mãos.</li>
+            <li>Modele a massa em pequenas bolinhas.</li>
+            <li>Coloque em uma assadeira (não precisa untar se a massa for bem amanteigada) e, se desejar um acabamento mais profissional, pincele com gema de ovo por cima antes de assar.</li>
+            <li>Leve ao forno pré-aquecido a 180°C por cerca de 20 minutos ou até que os salgadinhos estejam levemente dourados por baixo.</li>
+        </ol>
+    </div>    
+
+</body>
+</html>
+
+CSS
+/* ==== RESET BASE  */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+Anotações:
+F:\GitHub\chatgpt\Andrekenderson\Exercicios\html-css-js> cd briefing
+PS F:\GitHub\chatgpt\Andrekenderson\Exercicíos\html-css-js\briefing> mkdir assets, img, icons
+
+
+    Diretório: F:\GitHub\chatgpt\Andrekenderson\Exercicíos\html-css-js\briefing
+
+
+Mode                 LastWriteTime         Length Name                                                                                                                            
+----                 -------------         ------ ----                                                                                                                            
+d-----        23/06/2026     10:19                assets                                                                                                                          
+d-----        23/06/2026     10:19                img                                                                                                                             
+d-----        23/06/2026     10:19                icons                                                                                                                           
+
+
+PS F:\GitHub\chatgpt\Andrekenderson\Exercicíos\html-css-js\briefing> 
+Comecei na pasta errada, o caminho correto agora:
+F:\GitHub\Claude\Amores\briefing> 
+Como criei as pasta no local errado, foi só recortar e colar no local certo, ai descobri que não sei fazer isso pelo terminal/cmd/powershell, então a pergunta é: como fazer isso, recortar e colar em outro local, renomear e também copiar?
+Ponto 2:
+Junto com o HTML e CSS estou estudando:
+português, inglês (briefing - resumo) e digitação. Há, e receita😁,usar atalho do teclado: tecla Windows  + .  (ponto ).
+Mudar a imagem de png ou jpg para avif no squoosh.
+Faça a sua analise, daquele jeito, sempre usando (você sugere) as tecnologias mais modernas e o mais profissional que um estudante possa aprender.
+Mudei de novo/outra vez, novo caminho:
+F:\GitHub\Claude\Amores\briefing\Receita> 
+Ponto 3:
+Como colocar o nome dentro da image? Obs. isso é para o futuro, não agora, manter o cronograma, somente para que guarde ai na sua agenda/cronograma para consulta.
+Minhas anotações Passo a passo :
+criar a pasta raiz do projeto;
+criar as pastas internas, assets/img, assets/icons, css e js (a pensar da js ainda não ser usada).
+criar os arquivos;(futuramente  criar pelo PowerShell)
+index.html;
+style.css
+Ob. Criei as pasta pelo mkdir, mas errei tipo mkdir assets/img, icons,
+pelo que pude perceber fiz algo errado porque as pastas foram criadas mas ficaram todas na pasta raiz e não dentro da assets.
+Dúvida sobre:
+<source srcset="assets/img/salgadinho-de-queijo.avif" type="image.avif">
+            <source srcset="assets/img/salgadinho-de-queijo.png">
+            <img src="assets/img/salgadinho-de-queijo.avif" alt="Prato cheio de bolinhos">
+            <img src="assets/img/salgadinho-de-queijo.png" alt="Prato cheio de bolinhos">
+as duas últimas linhas precisam serem colocadas? Sei que vai falar sobre tudo, mas essa foi uma dúvida que surgiu na hora que estava fazendo.
+E só lembrando não fiz completamente sozinho, esse do source e o css usei o nosso exemplo anterior.
+Outro atalho no css:
+Ctrl + ;  (criar comentário).
+Sigo anotando.
+Bem acabo de abrir o navegador e a minha dúvida foi solucionada:
+<img src="assets/img/salgadinho-de-queijo.png" alt="Prato cheio de bolinhos">
+não precisa colocar. (como posso ou onde fazer para testar os dois modos? ).
+Tenho uma noção de como mudar o tamanho da imagem, mas vou esperar a sua explicação, porque tenho certeza que será o modo correto de se fazer.
+Faça e explique todas as correções o que esta errado e o que foi feito corretamente.
+E depois faça a sua, como foi feita no cartão de visitas.
+
+Qual a melhor maneira de te enviar as minhas anotações e a que usar menos tokens ou algo assim?
+Pensou que eu tinha sumido hein? Há você não pensa, so age/faz.
+
+A não, agora que terminei, lembrei que neste projeto não ativei, como se fala, o git.
+
+Meus Briefings (tem plural dessa palavra no inglês)
+
+## Briefing (Resumo) — Cartão de Visita Digital
+
+Preciso de uma página web simples que funcione como um cartão de visita digital. A página deve exibir uma única tela centralizada, com visual limpo e moderno.
+
+O cartão deve conter foto de perfil em formato circular, nome completo em destaque, profissão logo abaixo do nome em tom mais discreto, uma linha separadora sutil e uma lista de contatos com email, telefone e link do GitHub, cada um acompanhado de um ícone.
+
+O fundo da página deve ser em cinza claro, o cartão em branco com cantos arredondados e uma leve sombra para dar sensação de profundidade. A fonte deve ser simples e legível.
+
+A página deve funcionar bem em qualquer navegador moderno e as imagens devem ser otimizadas para carregamento rápido.
+
+---
+---
+**Briefing (Resumo) — Página de Receita**
+
+Preciso de uma página web simples que exiba uma receita culinária completa. A página deve ter visual organizado e agradável, com hierarquia clara de informações.
+
+A página deve conter uma foto do prato em destaque no topo, título da receita em destaque, uma breve descrição, informações rápidas como tempo de preparo e porções, lista de ingredientes e modo de preparo numerado passo a passo.
+
+O visual deve ser limpo, com boa tipografia e espaçamento confortável para leitura. Deve funcionar bem em qualquer navegador moderno e as imagens devem ser otimizadas.
+Faça tudo do passo 01, como se eu não tivesse feito, quero ver o modo correto de se fazer e as explicações de cada código usado no Vs Code para fazer "receta", mesmo os códigos usados nos projetos anteriores, etendido?
+Acho que agora terminei.
+como poder "ver", novo caminho, espero que definitivo:
+ F:\GitHub\Claude\Amores\Projetos\receita> 
+Como eu fiz esse texo hoje, da para responder todas as minhas dúvidas e perguntas?
+
+
+Ai esta meu caminho percorrido até aqui. Sua analise, e não esqueça passo a passo, nunca ir para o passo seguinte sem minha autorização, ok?
